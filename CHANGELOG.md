@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-12-23
+
+### Changed
+
+- Depends on `@inandu-solutions/grid-core` `^0.2.0` (was `^0.1.6`). The core release is a maintenance one with no API change.
+- Development dependencies (Angular CDK and Material 22.3.5 among them) and the GitHub Actions used by CI are updated to their latest compatible versions. No change to the public API.
+
 ## [1.8.0] - 2026-11-20
 
 ### Added
@@ -270,7 +277,8 @@ framework-agnostic core (`projects/inandu-grid/src/lib/core/`, no `@angular/*`).
 - A real Open XML `.xlsx` export is a `@inandu-solutions/grid-pro` feature, not part of the
   MIT core.
 
-[Unreleased]: https://github.com/inandusolutions/inandu-grid/compare/v1.8.0...HEAD
+[Unreleased]: https://github.com/inandusolutions/inandu-grid/compare/v1.9.0...HEAD
+[1.9.0]: https://github.com/inandusolutions/inandu-grid/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/inandusolutions/inandu-grid/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/inandusolutions/inandu-grid/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/inandusolutions/inandu-grid/compare/v1.5.0...v1.6.0
